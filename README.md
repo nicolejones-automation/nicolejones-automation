@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi, I'm Nicole Jones 👋
-### AI Automation Specialist · QA Engineer · 20+ Years in Tech
+### AI Automation Specialist · QA Engineer 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-nicolejones.tech-00e5a0?style=for-the-badge&logo=safari&logoColor=black)](https://nicolejones.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nicole--tjones--ms--mpa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicole-tjones-ms-mpa)
@@ -81,11 +81,11 @@ I sit at the intersection of **quality engineering** and **AI automation** — u
 
 ## 🎓 Education & Credentials
 
-- 🎓 **Master of Science (MS)** — Technology & Systems
+- 🎓 **Master of Science (MS)** — Counseling Psychology
 - 🎓 **Master of Public Administration (MPA)** — Policy, Leadership & Process
 - 🖥️ **CompTIA A+** (Core 1 · 220-1101)
 - 🤖 **AI Automation Specialist** — n8n, Make.com, AI Agent workflows
-- 🧪 **QA & API Testing** — Postman, Selenium, 20+ years applied experience
+- 🧪 **QA & API Testing** — Postman, Selenium
 
 ---
 
